@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>XiaoLiu71</title>
+</head>
+<script>
+    function pswd() {
+        var vr1 = document.getElementById("pswd_").value;
+        if (vr1 == "apple123") {
+            window.location.href = "home1.html";
+        } else {
+            alert("密码错误")
+        }
+}
+</script>
+<body style="display: flex;justify-content: center;align-items: center;height: 100vh;">
+    <div style="width: 320px;background-color: bisque;padding: 30px;border-radius: 20px;text-align: center">
+        <input type="password" id="pswd_" placeholder="请输入密码">
+        <button onclick="pswd()">进入展示</button>
+    </div>
+</body>
+</html>
